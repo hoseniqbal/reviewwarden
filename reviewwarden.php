@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       ReviewWarden: Stop Fake and Spam Product Reviews for WooCommerce
- * Plugin URI:        https://github.com/hoseniqbal/reviewwarden
+ * Plugin URI:        https://wardenplugins.com/plugins/reviewwarden/
  * Description:       Stops review bots with an invisible check, sends link and keyword spam to the spam folder, holds reviews from non-buyers and warns you about review attacks.
  * Version:           1.0.0
  * Requires at least: 6.2
