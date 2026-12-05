@@ -30,7 +30,7 @@ ReviewWarden never hides or deletes honest reviews because of their rating. Low 
 
 = Privacy =
 
-ReviewWarden stores product IDs, ratings and the reason a review was stopped. IP addresses are only kept for one day as a scrambled fingerprint for the daily limit. No external requests.
+ReviewWarden stores product IDs, ratings and the reason a review was stopped. IP addresses are only kept for one day as a scrambled fingerprint for the daily limit. No requests to outside services. Alert emails go only to the address you choose in the settings (the site admin email by default), sent with your site's own email setup. Nothing is sent to any other service.
 
 == Installation ==
 
